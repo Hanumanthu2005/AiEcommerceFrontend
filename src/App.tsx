@@ -13,7 +13,7 @@ import OrderDetails from "./pages/OrderDetails";
 import { useAuth } from "./context/AuthContext";
 import ProtectedRoute from "./components/ProtectedRoutes";
 import MyAccount from "./pages/MyAccount";
-import SellerRoute from "./context/SellerRoute";
+// import SellerRoute from "./context/SellerRoute";
 // import CreateProduct from "./pages/CreateProduct";
 function Home() {
   return (
